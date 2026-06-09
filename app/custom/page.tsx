@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { useMemo, useState } from "react"
 import { Check } from "lucide-react"
 
@@ -133,6 +134,17 @@ export default function CustomPage() {
                     {option}
                   </SelectionButton>
                 ))}
+              </div>
+              <div className="rounded-xl border border-[#C4956A]/30 bg-[#C4956A]/10 px-5 py-4 shadow-sm">
+                <p className="text-base font-medium leading-relaxed text-[#1C1C1C]/85">
+                  את מוזמנת להתייעץ איתנו ישירות ו
+                  <Link
+                    href="/contact"
+                    className="mx-1 font-semibold text-[#C4956A] underline decoration-[#C4956A]/40 underline-offset-4 transition-colors duration-300 hover:text-[#B8875C] hover:decoration-[#B8875C]"
+                  >
+                    ליצור קשר
+                  </Link>
+                </p>
               </div>
             </fieldset>
           </div>
